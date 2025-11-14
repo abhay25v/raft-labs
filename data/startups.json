@@ -1,0 +1,62 @@
+[
+  {
+    "name": "NovaAI",
+    "slug": "novaai",
+    "logo": "/logos/novaai.svg",
+    "sector": "Artificial Intelligence",
+    "funding": 120,
+    "hq": "San Francisco, USA",
+    "website": "https://novaai.example.com",
+    "description": "AI platform accelerating enterprise data insights with automated model lifecycle.",
+    "tags": ["ML Ops", "Enterprise", "Data"],
+    "founded": 2021
+  },
+  {
+    "name": "FlowLedger",
+    "slug": "flowledger",
+    "logo": "/logos/flowledger.svg",
+    "sector": "FinTech",
+    "funding": 85,
+    "hq": "London, UK",
+    "website": "https://flowledger.example.com",
+    "description": "Real-time treasury and cash flow orchestration for global finance teams.",
+    "tags": ["Payments", "SaaS"],
+    "founded": 2020
+  },
+  {
+    "name": "EcoMesh",
+    "slug": "ecomesh",
+    "logo": "/logos/ecomesh.svg",
+    "sector": "ClimateTech",
+    "funding": 42,
+    "hq": "Berlin, Germany",
+    "website": "https://ecomesh.example.com",
+    "description": "Decentralized sensor networks optimizing industrial energy consumption.",
+    "tags": ["IoT", "Sustainability"],
+    "founded": 2019
+  },
+  {
+    "name": "MedPulse",
+    "slug": "medpulse",
+    "logo": "/logos/medpulse.svg",
+    "sector": "HealthTech",
+    "funding": 64,
+    "hq": "Boston, USA",
+    "website": "https://medpulse.example.com",
+    "description": "Remote patient monitoring and predictive care analytics platform.",
+    "tags": ["Wearables", "Analytics"],
+    "founded": 2018
+  },
+  {
+    "name": "QuantumFabric",
+    "slug": "quantumfabric",
+    "logo": "/logos/quantumfabric.svg",
+    "sector": "DeepTech",
+    "funding": 200,
+    "hq": "Toronto, Canada",
+    "website": "https://quantumfabric.example.com",
+    "description": "Hybrid quantum/classical optimization layer for logistics and materials.",
+    "tags": ["Quantum", "Optimization"],
+    "founded": 2022
+  }
+]
